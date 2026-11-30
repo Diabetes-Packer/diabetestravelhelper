@@ -1,5 +1,11 @@
 const ARTICLES = [
   {
+    slug: "traveling-with-diabetes-in-switzerland-guide.html",
+    title: "Traveling with Diabetes in Switzerland: The Pharmacy, the Food, and the Trip (2026)",
+    desc: "Switzerland is the thirteenth country in this series, and the pharmacy rule is a familiar wall with Swiss details: insulin is prescription-only, a United States prescription cannot be filled directly at an Apotheke, and a Swiss doctor has to write a new one. The border allows up to one month of ordinary medicines for personal use, controlled medicines are capped at 30 days with a certificate, and the out-of-hours doctor service is cantonal, not national. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
+    emoji: "\U0001f1e8\U0001f1ed"
+  },
+  {
     slug: "traveling-with-diabetes-in-austria-guide.html",
     title: "Traveling with Diabetes in Austria: The Pharmacy, the Food, and the Trip (2026)",
     desc: "Austria is the twelfth country in this series, and the pharmacy rule is the same wall as Germany and the Netherlands: insulin is prescription-only, a United States prescription cannot be filled directly at an Apotheke, and an Austrian doctor has to write a new one. The border allows medicines for personal use under the Austrian Medicine Import Act, controlled medicines need a prescription or a Schengen certificate, and the out-of-hours doctor service answers on 141 when the doctor's office is closed. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
