@@ -1,5 +1,11 @@
 const ARTICLES = [
   {
+    slug: "traveling-with-diabetes-in-ireland-guide.html",
+    title: "Traveling with Diabetes in Ireland: The Pharmacy, the Food, and the Trip (2026)",
+    desc: "Ireland is the fourteenth country in this series, and the pharmacy rule is a familiar wall with Irish details: insulin is prescription-only, a United States prescription cannot be filled directly at an Irish pharmacy, and an Irish doctor has to write a new one. The border allows up to three months of prescription medicines for personal use, Ireland applies neither the Entry/Exit System nor ETIAS, and the Omnipod 5 has not launched in Ireland, so do not plan to buy Pods there. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
+    emoji: "\U0001f1ee\U0001f1ea"
+  },
+  {
     slug: "traveling-with-diabetes-in-switzerland-guide.html",
     title: "Traveling with Diabetes in Switzerland: The Pharmacy, the Food, and the Trip (2026)",
     desc: "Switzerland is the thirteenth country in this series, and the pharmacy rule is a familiar wall with Swiss details: insulin is prescription-only, a United States prescription cannot be filled directly at an Apotheke, and a Swiss doctor has to write a new one. The border allows up to one month of ordinary medicines for personal use, controlled medicines are capped at 30 days with a certificate, and the out-of-hours doctor service is cantonal, not national. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
