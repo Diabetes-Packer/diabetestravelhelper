@@ -1,5 +1,11 @@
 const ARTICLES = [
   {
+    slug: "traveling-with-diabetes-in-denmark-guide.html",
+    title: "Traveling with Diabetes in Denmark: The Pharmacy, the Food, and the Trip (2026)",
+    desc: "Denmark is the fifteenth country in this series, and the pharmacy rule has Danish details: insulin is prescription-only, a United States prescription cannot be filled directly at a Danish pharmacy, and a Danish doctor has to write a new one. New import rules from 1 January 2026 allow ordinary medicine for personal use with documentation, cap narcotic medicines at 30 days, and Denmark applies the Entry/Exit System, with ETIAS to follow when it starts. The Omnipod 5 has been available in Denmark since January 2025, and Copenhagen has Denmark's only pharmacy open 24 hours a day. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
+    emoji: "\U0001f1e9\U0001f1f0"
+  },
+  {
     slug: "traveling-with-diabetes-in-ireland-guide.html",
     title: "Traveling with Diabetes in Ireland: The Pharmacy, the Food, and the Trip (2026)",
     desc: "Ireland is the fourteenth country in this series, and the pharmacy rule is a familiar wall with Irish details: insulin is prescription-only, a United States prescription cannot be filled directly at an Irish pharmacy, and an Irish doctor has to write a new one. The border allows up to three months of prescription medicines for personal use, Ireland applies neither the Entry/Exit System nor ETIAS, and the Omnipod 5 has not launched in Ireland, so do not plan to buy Pods there. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
