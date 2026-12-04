@@ -1,5 +1,11 @@
 const ARTICLES = [
   {
+    slug: "traveling-with-diabetes-in-sweden-guide.html",
+    title: "Traveling with Diabetes in Sweden: The Pharmacy, the Food, and the Trip (2026)",
+    desc: "Sweden is the seventeenth country in this series, and the pharmacy rule has Swedish details: insulin is prescription-only, a United States prescription cannot be filled directly at a Swedish pharmacy, and a Swedish doctor has to write a new one. From outside the European Economic Area you may bring up to 3 months of medicine for personal use, and medicines that contain a narcotic substance are capped at 5 days when you arrive from outside the Schengen Area. Sweden applies the Entry/Exit System, with ETIAS to follow when it starts. The Omnipod 5 has been available in Sweden since January 2025, and Stockholm has a pharmacy open 24 hours a day. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
+    emoji: "\U0001f1f8\U0001f1ea"
+  },
+  {
     slug: "traveling-with-diabetes-in-norway-guide.html",
     title: "Traveling with Diabetes in Norway: The Pharmacy, the Food, and the Trip (2026)",
     desc: "Norway is the sixteenth country in this series, and the pharmacy rule has Norwegian details: insulin is prescription-only, a United States prescription cannot be filled directly at a Norwegian pharmacy, and a Norwegian doctor has to write a new one. From outside the European Economic Area you may bring up to 3 months of medicine for personal use, and medicines that contain a narcotic substance are capped at 30 days and must be declared in the red channel. Norway applies the Entry/Exit System, with ETIAS to follow when it starts. The Omnipod 5 has been available in Norway since January 2025, and Oslo has two pharmacies open 24 hours a day. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
