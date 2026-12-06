@@ -1,5 +1,11 @@
 const ARTICLES = [
   {
+    slug: "traveling-with-diabetes-in-iceland-guide.html",
+    title: "Traveling with Diabetes in Iceland: The Pharmacy, the Food, and the Trip (2026)",
+    desc: "Iceland is the nineteenth country in this series, and the fifth Nordic country, completing the Nordic set. The pharmacy rule has Icelandic details: insulin is prescription-only, a United States prescription cannot be filled directly at an Icelandic pharmacy, and an Icelandic doctor has to write a new one. From outside the European Economic Area you may bring up to 100 days of medicine for personal use, and medicines classified as narcotic and psychotropic are capped at 30 days. Iceland applies the Entry/Exit System, with ETIAS to follow when it starts. The Dexcom G7 is available in Iceland, the Omnipod 5 has not launched there, and no pharmacy in Iceland is open around the clock. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
+    emoji: "\U0001f1ee\U0001f1f8"
+  },
+  {
     slug: "traveling-with-diabetes-in-finland-guide.html",
     title: "Traveling with Diabetes in Finland: The Pharmacy, the Food, and the Trip (2026)",
     desc: "Finland is the eighteenth country in this series, and the pharmacy rule has Finnish details: insulin is prescription-only, a United States prescription cannot be filled directly at a Finnish pharmacy, and a Finnish doctor has to write a new one. From outside the European Economic Area you may bring up to 3 months of medicine for personal use, and medicines classified as a narcotic are capped at 14 days when you arrive from outside the Schengen Area. Finland applies the Entry/Exit System, with ETIAS to follow when it starts. The Omnipod 5 has been available in Finland since January 2025, and Helsinki has a pharmacy open 24 hours a day. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
