@@ -1,5 +1,11 @@
 const ARTICLES = [
   {
+    slug: "traveling-with-diabetes-in-greece-guide.html",
+    title: "Traveling with Diabetes in Greece: The Pharmacy, the Food, and the Trip (2026)",
+    desc: "Greece is the twentieth country in this series. The pharmacy rule has Greek details: insulin is prescription-only, a United States prescription cannot be filled directly at a Greek pharmacy, and a Greek doctor has to write a new one. Bring just enough medicine to cover your stay, up to 5 different prescribed medicines with no more than 2 boxes of each, and carry a doctor's letter and a copy of your prescription. Greece applies the Entry/Exit System, with ETIAS to follow when it starts. The Dexcom G7 is available in Greece, the Omnipod 5 is planned to launch in the first half of 2027, so it has not launched yet, and Greek pharmacies run a duty rota at night instead of staying open around the clock. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
+    emoji: "\U0001f1ec\U0001f1f7"
+  },
+  {
     slug: "traveling-with-diabetes-in-iceland-guide.html",
     title: "Traveling with Diabetes in Iceland: The Pharmacy, the Food, and the Trip (2026)",
     desc: "Iceland is the nineteenth country in this series, and the fifth Nordic country, completing the Nordic set. The pharmacy rule has Icelandic details: insulin is prescription-only, a United States prescription cannot be filled directly at an Icelandic pharmacy, and an Icelandic doctor has to write a new one. From outside the European Economic Area you may bring up to 100 days of medicine for personal use, and medicines classified as narcotic and psychotropic are capped at 30 days. Iceland applies the Entry/Exit System, with ETIAS to follow when it starts. The Dexcom G7 is available in Iceland, the Omnipod 5 has not launched there, and no pharmacy in Iceland is open around the clock. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
