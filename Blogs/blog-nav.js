@@ -1,5 +1,11 @@
 const ARTICLES = [
   {
+    slug: "packing-diabetes-supplies-cold-weather-travel.html",
+    title: "Packing Diabetes Supplies for Cold Weather Travel (2026)",
+    desc: "Cold is the packing problem most diabetes travelers underestimate: insulin freezes at 32F, and frozen insulin must be thrown away. The Dexcom G7 sensor works from 50F to 107.6F and stores from 36F to 86F, and the Omnipod 5 Pod works from 41F to 104F, so the devices you wear stay warm under layers and the spares are the risk. This guide covers the manufacturer numbers, what cold actually does to a pod and a sensor, and how to pack for a ski trip or a winter trip, with the 20 percent buffer and the carry-on rule.",
+    emoji: "\u2744\ufe0f"
+  },
+  {
     slug: "traveling-with-diabetes-in-greece-guide.html",
     title: "Traveling with Diabetes in Greece: The Pharmacy, the Food, and the Trip (2026)",
     desc: "Greece is the twentieth country in this series. The pharmacy rule has Greek details: insulin is prescription-only, a United States prescription cannot be filled directly at a Greek pharmacy, and a Greek doctor has to write a new one. Bring just enough medicine to cover your stay, up to 5 different prescribed medicines with no more than 2 boxes of each, and carry a doctor's letter and a copy of your prescription. Greece applies the Entry/Exit System, with ETIAS to follow when it starts. The Dexcom G7 is available in Greece, the Omnipod 5 is planned to launch in the first half of 2027, so it has not launched yet, and Greek pharmacies run a duty rota at night instead of staying open around the clock. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
