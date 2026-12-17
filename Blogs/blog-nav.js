@@ -1,5 +1,11 @@
 const ARTICLES = [
   {
+    slug: "packing-for-trip-kid-type-1-diabetes.html",
+    title: "Packing for a Trip When Your Kid Has Type 1 Diabetes (2026)",
+    desc: "Packing for a kid with type 1 diabetes works best as three bags: what your kid carries, what you carry, and a backup split so one lost bag is never all the supplies lost. This guide covers the 20 percent buffer, Pod and sensor counts, the low kit and glucagon, school trip paperwork with the Diabetes Medical Management Plan and 504 plan, and what changes at airport security with a child.",
+    emoji: "\U0001f9d2"
+  },
+  {
     slug: "backpacking-light-type-1-diabetes-week-supplies.html",
     title: "Backpacking Light with Type 1 Diabetes: A Week of Supplies in One Bag (2026)",
     desc: "A week of diabetes supplies fits in one bag when the counts come from the 20 percent rule. A Pod lasts up to 3 days, so a 7-day trip needs 3 Pods and the buffer makes 4, and a Dexcom G7 sensor lasts up to 10 days, so one sensor on your arm plus one spare covers the week. This guide works out the insulin math from your daily dose, the pod and sensor counts, what to cut when space is tight, and how to split the backup across bags, with the carry-on rule and the care-team disclaimer.",
