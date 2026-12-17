@@ -1,5 +1,11 @@
 const ARTICLES = [
   {
+    slug: "traveling-with-diabetes-in-australia-guide.html",
+    title: "Traveling with Diabetes in Australia: Insulin, Pharmacies and Emergency Numbers (2026)",
+    desc: "Australia is the twenty-first country in this series. The traveller's exemption lets you bring up to a 3-month supply of medicine for personal use, in its original packaging with the dispensing label, with a prescription or a doctor's letter, and you should be ready to declare it when you arrive. Insulin is prescription-only in Australia, so if you run out, an Australian prescriber has to write a local prescription before a pharmacy can supply it. A visitor from the United States is not eligible for an Australian Medicare card or the National Diabetes Services Scheme, so plan to pay the retail price and claim it back from travel insurance. The Omnipod 5 and the Dexcom G7 are both available in Australia, December is summer, glucose is measured in millimoles per litre, and the emergency number is 000. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
+    emoji: "\U0001f1e6\U0001f1fa"
+  },
+  {
     slug: "how-much-diabetes-gear-to-pack-weekend-vs-two-week.html",
     title: "How Much Diabetes Gear to Pack: Weekend vs Two-Week Trip (2026)",
     desc: "How much diabetes gear to pack for a 3-day weekend, a 7-day trip, and a 14-day trip, with the math shown: Pods, Dexcom G7 sensors, insulin from your own daily dose, test strips, and sugar packets, each counted from trip length plus a 20 percent buffer and rounded up. Worked examples are labeled as examples, so you plug in your own daily dose and your own checks per day instead of copying someone else's numbers.",
