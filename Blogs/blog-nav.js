@@ -1,5 +1,11 @@
 const ARTICLES = [
   {
+    slug: "traveling-with-diabetes-in-thailand-guide.html",
+    title: "Traveling with Diabetes in Thailand: Insulin, Pharmacies and Emergency Numbers (2026)",
+    desc: "Thailand is the twenty-third country in this series. You can bring up to a 30-day supply of medicine for personal use, in its original packaging, with your doctor prescription, and controlled medicines follow stricter Thai Food and Drug Administration permit rules. December is the cool, dry season in Bangkok and still averages about 90 degrees Fahrenheit, so heat is the packing problem. No manufacturer source verified the Dexcom G7 or the Omnipod 5 as sold in Thailand, so pack every sensor and every Pod you need. Glucose is commonly reported in milligrams per decilitre, the ambulance number is 1669, police are 191, and the Tourist Police are 1155. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
+    emoji: "\U0001f1f9\U0001f1ed"
+  },
+  {
     slug: "traveling-with-diabetes-in-new-zealand-guide.html",
     title: "Traveling with Diabetes in New Zealand: Insulin, Pharmacies and Emergency Numbers (2026)",
     desc: "New Zealand is the twenty-second country in this series. You can bring up to a 3-month supply of prescription medicine for personal use, in its original packaging, with a copy of your prescription or a doctor letter, and controlled drugs are capped at a 1-month supply and must always be declared. Insulin is prescription-only in New Zealand, so plan on seeing a New Zealand doctor for a local prescription if you run out, because the pharmacy emergency supply route is for citizens and residents with a recent New Zealand prescription. The Dexcom G7 is available in New Zealand, but no manufacturer source verified the Omnipod 5 as sold there, so pack every Pod you need. December is summer, glucose is measured in millimoles per litre, the emergency number is 111, and Healthline on 0800 611 116 gives free health advice at any hour. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
