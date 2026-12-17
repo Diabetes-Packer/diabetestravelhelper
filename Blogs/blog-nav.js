@@ -1,5 +1,11 @@
 const ARTICLES = [
   {
+    slug: "backpacking-light-type-1-diabetes-week-supplies.html",
+    title: "Backpacking Light with Type 1 Diabetes: A Week of Supplies in One Bag (2026)",
+    desc: "A week of diabetes supplies fits in one bag when the counts come from the 20 percent rule. A Pod lasts up to 3 days, so a 7-day trip needs 3 Pods and the buffer makes 4, and a Dexcom G7 sensor lasts up to 10 days, so one sensor on your arm plus one spare covers the week. This guide works out the insulin math from your daily dose, the pod and sensor counts, what to cut when space is tight, and how to split the backup across bags, with the carry-on rule and the care-team disclaimer.",
+    emoji: "\U0001f392"
+  },
+  {
     slug: "packing-diabetes-supplies-hot-weather-travel.html",
     title: "Packing Diabetes Supplies for Hot Weather Travel (2026)",
     desc: "Heat is the packing problem most diabetes travelers underestimate: in-use insulin stays below 86F, and a parked car in summer hits 130F inside. The Dexcom G7 sensor works from 50F to 107.6F and stores from 36F to 86F, and the Omnipod 5 Pod works from 41F to 104F, so the devices you wear ride at body temperature inside their operating ranges and the spares are the risk. This guide covers the manufacturer numbers, what heat actually does to a pod and a sensor, and how to pack for a beach trip or a summer trip, with the 20 percent buffer and the carry-on rule.",
