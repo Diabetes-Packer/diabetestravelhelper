@@ -1,5 +1,11 @@
 const ARTICLES = [
   {
+    slug: "how-much-diabetes-gear-to-pack-weekend-vs-two-week.html",
+    title: "How Much Diabetes Gear to Pack: Weekend vs Two-Week Trip (2026)",
+    desc: "How much diabetes gear to pack for a 3-day weekend, a 7-day trip, and a 14-day trip, with the math shown: Pods, Dexcom G7 sensors, insulin from your own daily dose, test strips, and sugar packets, each counted from trip length plus a 20 percent buffer and rounded up. Worked examples are labeled as examples, so you plug in your own daily dose and your own checks per day instead of copying someone else's numbers.",
+    emoji: "\U0001f9f3"
+  },
+  {
     slug: "packing-for-trip-kid-type-1-diabetes.html",
     title: "Packing for a Trip When Your Kid Has Type 1 Diabetes (2026)",
     desc: "Packing for a kid with type 1 diabetes works best as three bags: what your kid carries, what you carry, and a backup split so one lost bag is never all the supplies lost. This guide covers the 20 percent buffer, Pod and sensor counts, the low kit and glucagon, school trip paperwork with the Diabetes Medical Management Plan and 504 plan, and what changes at airport security with a child.",
