@@ -1,5 +1,11 @@
 const ARTICLES = [
   {
+    slug: "packing-diabetes-supplies-hot-weather-travel.html",
+    title: "Packing Diabetes Supplies for Hot Weather Travel (2026)",
+    desc: "Heat is the packing problem most diabetes travelers underestimate: in-use insulin stays below 86F, and a parked car in summer hits 130F inside. The Dexcom G7 sensor works from 50F to 107.6F and stores from 36F to 86F, and the Omnipod 5 Pod works from 41F to 104F, so the devices you wear ride at body temperature inside their operating ranges and the spares are the risk. This guide covers the manufacturer numbers, what heat actually does to a pod and a sensor, and how to pack for a beach trip or a summer trip, with the 20 percent buffer and the carry-on rule.",
+    emoji: "\u2600\ufe0f"
+  },
+  {
     slug: "packing-diabetes-supplies-cold-weather-travel.html",
     title: "Packing Diabetes Supplies for Cold Weather Travel (2026)",
     desc: "Cold is the packing problem most diabetes travelers underestimate: insulin freezes at 32F, and frozen insulin must be thrown away. The Dexcom G7 sensor works from 50F to 107.6F and stores from 36F to 86F, and the Omnipod 5 Pod works from 41F to 104F, so the devices you wear stay warm under layers and the spares are the risk. This guide covers the manufacturer numbers, what cold actually does to a pod and a sensor, and how to pack for a ski trip or a winter trip, with the 20 percent buffer and the carry-on rule.",
