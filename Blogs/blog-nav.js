@@ -1,5 +1,11 @@
 const ARTICLES = [
   {
+    slug: "traveling-with-diabetes-in-new-zealand-guide.html",
+    title: "Traveling with Diabetes in New Zealand: Insulin, Pharmacies and Emergency Numbers (2026)",
+    desc: "New Zealand is the twenty-second country in this series. You can bring up to a 3-month supply of prescription medicine for personal use, in its original packaging, with a copy of your prescription or a doctor letter, and controlled drugs are capped at a 1-month supply and must always be declared. Insulin is prescription-only in New Zealand, so plan on seeing a New Zealand doctor for a local prescription if you run out, because the pharmacy emergency supply route is for citizens and residents with a recent New Zealand prescription. The Dexcom G7 is available in New Zealand, but no manufacturer source verified the Omnipod 5 as sold there, so pack every Pod you need. December is summer, glucose is measured in millimoles per litre, the emergency number is 111, and Healthline on 0800 611 116 gives free health advice at any hour. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
+    emoji: "\U0001f1f3\U0001f1ff"
+  },
+  {
     slug: "traveling-with-diabetes-in-australia-guide.html",
     title: "Traveling with Diabetes in Australia: Insulin, Pharmacies and Emergency Numbers (2026)",
     desc: "Australia is the twenty-first country in this series. The traveller's exemption lets you bring up to a 3-month supply of medicine for personal use, in its original packaging with the dispensing label, with a prescription or a doctor's letter, and you should be ready to declare it when you arrive. Insulin is prescription-only in Australia, so if you run out, an Australian prescriber has to write a local prescription before a pharmacy can supply it. A visitor from the United States is not eligible for an Australian Medicare card or the National Diabetes Services Scheme, so plan to pay the retail price and claim it back from travel insurance. The Omnipod 5 and the Dexcom G7 are both available in Australia, December is summer, glucose is measured in millimoles per litre, and the emergency number is 000. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
