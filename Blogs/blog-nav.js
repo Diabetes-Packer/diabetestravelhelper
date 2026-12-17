@@ -1,5 +1,11 @@
 const ARTICLES = [
   {
+    slug: "traveling-with-diabetes-in-philippines-guide.html",
+    title: "Traveling with Diabetes in the Philippines: Insulin, Pharmacies and Emergency Numbers (2026)",
+    desc: "The Philippines is the twenty-fifth country in this series. Prescription medicine for personal use can travel without prior Food and Drug Administration clearance in the quantity or volume on your prescription, with the actual prescription presented showing your doctor license or practice number, while insulin needles, lancets and maintenance test strips are listed at up to 100 pieces each and dangerous drugs follow a 30-day rule with a doctor letter. December in Manila averages about 87 degrees Fahrenheit, so heat is the packing problem. Insulin is a prescription medicine in the register rows checked, Dexcom has announced its ONE+ sensor as coming soon, and no manufacturer source verified the Dexcom G7 or the Omnipod 5 as sold in the Philippines, so pack every sensor and every Pod you need. Glucose is reported in milligrams per decilitre in Philippine sources, English is an official language, and the emergency number is 911. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
+    emoji: "\U0001f1f5\U0001f1ed"
+  },
+  {
     slug: "traveling-with-diabetes-in-vietnam-guide.html",
     title: "Traveling with Diabetes in Vietnam: Insulin, Pharmacies and Emergency Numbers (2026)",
     desc: "Vietnam is the twenty-fourth country in this series. Ordinary medicine for your own treatment can travel without an import permit up to a 30-day supply at the dose on your prescription, in original packaging, while narcotic medicine is capped at 7 days and addictive or psychotropic medicine at 7 to 10 days depending on the source, so plan around 7 and check with a Vietnamese embassy. December in Ho Chi Minh City still averages about 89 degrees Fahrenheit, so heat is the packing problem. No manufacturer source verified the Dexcom G7 or the Omnipod 5 as sold in Vietnam, so pack every sensor and every Pod you need. Confirm the glucose unit on any printout, because both milligrams per decilitre and millimoles per litre appear in Vietnamese sources. The ambulance number is 115, police are 113, and fire is 114. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
