@@ -1,5 +1,11 @@
 const ARTICLES = [
   {
+    slug: "traveling-with-diabetes-in-vietnam-guide.html",
+    title: "Traveling with Diabetes in Vietnam: Insulin, Pharmacies and Emergency Numbers (2026)",
+    desc: "Vietnam is the twenty-fourth country in this series. Ordinary medicine for your own treatment can travel without an import permit up to a 30-day supply at the dose on your prescription, in original packaging, while narcotic medicine is capped at 7 days and addictive or psychotropic medicine at 7 to 10 days depending on the source, so plan around 7 and check with a Vietnamese embassy. December in Ho Chi Minh City still averages about 89 degrees Fahrenheit, so heat is the packing problem. No manufacturer source verified the Dexcom G7 or the Omnipod 5 as sold in Vietnam, so pack every sensor and every Pod you need. Confirm the glucose unit on any printout, because both milligrams per decilitre and millimoles per litre appear in Vietnamese sources. The ambulance number is 115, police are 113, and fire is 114. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
+    emoji: "\U0001f1fb\U0001f1f3"
+  },
+  {
     slug: "traveling-with-diabetes-in-thailand-guide.html",
     title: "Traveling with Diabetes in Thailand: Insulin, Pharmacies and Emergency Numbers (2026)",
     desc: "Thailand is the twenty-third country in this series. You can bring up to a 30-day supply of medicine for personal use, in its original packaging, with your doctor prescription, and controlled medicines follow stricter Thai Food and Drug Administration permit rules. December is the cool, dry season in Bangkok and still averages about 90 degrees Fahrenheit, so heat is the packing problem. No manufacturer source verified the Dexcom G7 or the Omnipod 5 as sold in Thailand, so pack every sensor and every Pod you need. Glucose is commonly reported in milligrams per decilitre, the ambulance number is 1669, police are 191, and the Tourist Police are 1155. This guide covers the import rules, the pharmacy, and the trip, from official sources.",
