@@ -319,11 +319,11 @@
       <span class="personalized-badge">Personalized for you</span>
     </div>
     <p class="products-subhead" id="productsSubhead">Selected based on your specific devices and trip needs</p>
-    <div class="products-grid" id="productsGrid"></div>
     <p class="affiliate-disclaimer">
-      <strong>Affiliate disclosure:</strong> We may earn a small commission if you purchase through our links, at no extra cost to you.
+      <strong>Affiliate disclosure:</strong> As an Amazon Associate, I earn from qualifying purchases. We may earn a small commission if you purchase through our links, at no extra cost to you.
       We only recommend products that genuinely help people with diabetes travel safely.
     </p>
+    <div class="products-grid" id="productsGrid"></div>
   </div>
 
   <footer class="page-footer">
@@ -393,12 +393,21 @@ const PRODUCTS = {
   },
 
   glucoseTabs: {
-    name: 'Fast-Acting Glucose Tablets',
-    desc: 'Quick, reliable treatment for low blood sugar. Shelf-stable and easy to pack anywhere.',
+    name: 'Sugar Packets for Lows',
+    desc: 'What I actually use: plain sugar packets, one in the 60s and two below 60. Each packet is about 3.5 grams of sugar, they handle heat well, and any coffee shop can restock you.',
     tag: 'device',
     showFor: ['lows'],
-    img: 'https://m.media-amazon.com/images/I/81SMJP+RUnL._AC_SL400_.jpg',
-    url: 'https://www.amazon.com/TRUEplus-Glucose-Tablets-50ct-Orange/dp/B01F69QD5U?linkCode=ll2&tag=diabetestrave-20'
+    img: '',
+    url: 'https://www.amazon.com/dp/B0005ZXKX4?tag=diabetestrave-20'
+  },
+
+  powerBank: {
+    name: 'Anker MagGo Slim Magnetic Power Bank',
+    desc: 'Your phone is your CGM display, so a dead phone means no readings and no alarms. This 10,000mAh battery snaps magnetically to MagSafe and Qi2 phones and also charges over USB-C.',
+    tag: 'device',
+    showFor: ['universal'],
+    img: '',
+    url: 'https://www.amazon.com/dp/B0D7DKJ75M?tag=diabetestrave-20'
   },
 
   omnipodArmband: {
@@ -486,6 +495,7 @@ function buildProductList(pump, cgm, lows) {
   if (pump === 'tandem_mobi')                          { add('tandemCase'); }
   if (cgm === 'dexcomg6')                              { add('dexcomG6Patches'); }
   add('glucoseTabs');
+  add('powerBank');
   add('skinTac');
   add('alcoholWipes');
   add('supplyOrganizer');
@@ -513,7 +523,7 @@ function renderProducts(productIds, pump, cgm, lows) {
 
     const linkHtml = isPlaceholder
       ? `<a class="product-link coming-soon" aria-disabled="true">Link coming soon</a>`
-      : `<a href="${p.url}" target="_blank" rel="nofollow noopener" class="product-link">View on Amazon →</a>`;
+      : `<a href="${p.url}" target="_blank" rel="nofollow sponsored noopener" class="product-link">View on Amazon →</a>`;
 
     const card = document.createElement('div');
     card.className = `product-card${isPlaceholder ? ' placeholder' : ''}`;
