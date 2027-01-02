@@ -1,5 +1,11 @@
 const ARTICLES = [
   {
+    slug: "switching-dexcom-to-freestyle-libre-3-plus-travel-guide.html",
+    title: "Switching From Dexcom to FreeStyle Libre 3 Plus Before a Trip: Travel Checklist (2027)",
+    desc: "Checked January 2, 2027. If your plan switched you from Dexcom to Abbott FreeStyle Libre 3 Plus, the airport rule flips: Abbott says the sensor can be exposed to airport metal detectors, but some full-body scanners use x-ray or millimeter radio-wave that you cannot expose the sensor to, so request another type of screening. The Libre 3 Plus wears up to 15 days and can be used with compatible insulin pumps. This checklist covers counting the sensor end date against trip dates, confirming the exact sensor name and pump pairing, checking phone app compatibility, packing a spare sensor and backup meter in your carry-on, and what to say at the checkpoint.",
+    emoji: "\U0001f504"
+  },
+  {
     slug: "dexcom-coverage-change-january-2027-travel-guide.html",
     title: "Dexcom Coverage Changes January 1, 2027: What Travelers Should Do Next",
     desc: "Checked January 1, 2027. Some CVS Caremark and Aetna Commercial pharmacy benefit designs move from Dexcom exclusive to Abbott FreeStyle Libre exclusive continuous glucose monitor (CGM) coverage beginning January 1, 2027, and Dexcom says coverage varies by employer, health plan and benefit design. If you travel soon, check your own plan first, count the sensors you have against your trip dates, and do not switch sensor systems right before a trip without a plan agreed with your care team. This guide covers the phone call to make, the formulary exception route, the medical benefit route through a durable medical equipment (DME) supplier, pump compatibility checks for Omnipod 5 and Tandem pumps, the exact sensor name to confirm, and how to pack backup supplies for either system.",
